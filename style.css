@@ -11,10 +11,10 @@ html {
 }
 
 :root{
-    --color1: #469B9B;
+    --color1: #9b4675;
     --color2: #F06B1D;
     --color3: #00EFEE;
-    --color4: #B06A41;
+    --color4: #b041b0;
     --color5: #705546;
 }
 
@@ -93,7 +93,7 @@ button {
     border-radius: 10px;
     color: white;
     border: none;
-    padding: 10px 20px;
+    padding: 30px 50px;
     cursor: pointer;
     margin-top: 10px;
     transition: padding 0.3s;
