@@ -118,3 +118,25 @@ footer{
     border-top: 2px solid var(--color3);
     color: white;
 }
+
+/* Effet scintillant au survol */
+.indice:hover {
+    animation: scintille 0.15s infinite alternate;
+}
+
+@keyframes scintille {
+    0% {
+        text-shadow: 
+            0 0 5px var(--color3),
+            0 0 10px var(--color3),
+            0 0 20px var(--color2);
+        opacity: 1;
+    }
+    100% {
+        text-shadow:
+            0 0 2px var(--color3),
+            0 0 5px var(--color2),
+            0 0 10px var(--color1);
+        opacity: 0.7;
+    }
+}
